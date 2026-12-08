@@ -1,0 +1,31 @@
+Category,Original category weight,Product style,Style share within category,Color,Color share within style,Planning notes
+Electronics,0.4,Smartphones,0.5,Black,0.5,"Focus on popular brands (Apple, Samsung, Xiaomi). Prioritize high-end and mid-range smartphones."
+Electronics,0.4,Smartphones,0.5,Silver/Grey,0.3,"Focus on popular brands (Apple, Samsung, Xiaomi). Prioritize high-end and mid-range smartphones."
+Electronics,0.4,Smartphones,0.5,"Other Colors (Blue, Red)",0.2,"Focus on popular brands (Apple, Samsung, Xiaomi). Prioritize high-end and mid-range smartphones."
+Electronics,0.4,Laptops,0.3,Silver/Grey,0.6,Target students and professionals with a mix of gaming and productivity laptops.
+Electronics,0.4,Laptops,0.3,Black,0.4,Target students and professionals with a mix of gaming and productivity laptops.
+Electronics,0.4,"Accessories (Headphones, Chargers, Smartwatches)",0.2,Mixed Colors,1.0,"Includes fast chargers, true wireless earbuds, and smartwatch bands."
+Fashion,0.2,"Casual Wear (T-Shirts, Jeans)",0.5,"Neutral Tones (Beige, Navy, White)",0.6,Focus on basics and fast fashion for everyday use.
+Fashion,0.2,"Casual Wear (T-Shirts, Jeans)",0.5,Patterns/Printed,0.4,Focus on basics and fast fashion for everyday use.
+Fashion,0.2,Sportswear (Activewear),0.3,"Vibrant Colors (Red, Blue)",0.7,Includes performance-based items like moisture-wicking materials.
+Fashion,0.2,Sportswear (Activewear),0.3,Neutral Tones,0.3,Includes performance-based items like moisture-wicking materials.
+Fashion,0.2,"Accessories (Shoes, Bags)",0.2,Black/Brown,0.8,Includes comfortable and trendy footwear and multi-purpose bags.
+Fashion,0.2,"Accessories (Shoes, Bags)",0.2,"Bold Colors (Red, Green)",0.2,Includes comfortable and trendy footwear and multi-purpose bags.
+Home & Kitchen,0.15,Kitchen Appliances,0.4,Stainless Steel,0.5,"Includes blenders, microwaves, and coffee makers."
+Home & Kitchen,0.15,Kitchen Appliances,0.4,White,0.3,"Includes blenders, microwaves, and coffee makers."
+Home & Kitchen,0.15,Kitchen Appliances,0.4,Other Colors,0.2,"Includes blenders, microwaves, and coffee makers."
+Home & Kitchen,0.15,Home Decor,0.3,"Warm Colors (Beige, Gold)",0.6,"Includes wall art, vases, and decorative lighting."
+Home & Kitchen,0.15,Home Decor,0.3,"Earth Tones (Brown, Green)",0.4,"Includes wall art, vases, and decorative lighting."
+Home & Kitchen,0.15,Storage Solutions,0.3,Transparent,0.5,"Includes modular shelving, bins, and multi-use containers."
+Home & Kitchen,0.15,Storage Solutions,0.3,White/Neutral,0.5,"Includes modular shelving, bins, and multi-use containers."
+Beauty & Personal Care,0.15,Skincare,0.5,N/A,,"Focus on moisturizers, sunscreens, and serums targeting diverse skin types."
+Beauty & Personal Care,0.15,Makeup,0.3,Diverse Skin-Tone Shades,1.0,"Includes foundation, lipstick, and eyeshadow kits in inclusive shade ranges."
+Beauty & Personal Care,0.15,Haircare Products,0.2,N/A,,"Shampoos, conditioners, and styling products."
+Toys & Baby Products,0.1,Educational Toys,0.7,Bright Primary Colors,0.6,"STEM-focused toys, puzzles, and art supplies for cognitive development."
+Toys & Baby Products,0.1,Educational Toys,0.7,Pastel Colors,0.4,"STEM-focused toys, puzzles, and art supplies for cognitive development."
+Toys & Baby Products,0.1,Baby Essentials,0.3,"Pastel Colors (Pink, Blue)",0.5,"Includes diapers, baby bottles, and soft toys."
+Toys & Baby Products,0.1,Baby Essentials,0.3,White/Neutral,0.5,"Includes diapers, baby bottles, and soft toys."
+Other Categories,0.1,Books & Media,0.4,N/A,,"Includes bestsellers, academic books, and trending media items like CDs and games."
+Other Categories,0.1,Health & Fitness Equipment,0.3,Neutral Colors,0.8,"Dumbbells, yoga mats, resistance bands, etc."
+Other Categories,0.1,Health & Fitness Equipment,0.3,Vibrant Colors,0.2,"Dumbbells, yoga mats, resistance bands, etc."
+Other Categories,0.1,Pet Supplies,0.3,Mixed Colors,1.0,"Includes pet food, grooming items, and accessories."

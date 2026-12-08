@@ -1,0 +1,7 @@
+Month,Prior sales $M,Plan sales $M,Revised sales $M,Prior BOM $M,Plan BOM $M,Revised BOM $M,Prior EOM $M,Plan EOM $M,Revised EOM $M,Prior markdown rate,Plan markdown rate,Revised markdown rate,Plan receipts retail $M,Revised receipts retail $M,Prior purchases cost $M,Plan purchases cost $M,Revised purchases cost $M,Source target stock-to-sales
+Mar,50,53,54,40,42,43,30,32,33,0.05,0.04,0.03,48,50,38,40,42,1.3
+Apr,52,55,57,42,43,45,32,34,36,0.05,0.04,0.04,50,52,40,42,44,1.3
+May,54,58,60,43,45,46,34,36,38,0.05,0.04,0.04,52,54,41,44,46,1.3
+Jun,55,60,62,44,46,48,35,38,40,0.06,0.05,0.05,54,57,42,45,48,1.3
+Jul,56,62,65,45,48,50,36,39,42,0.06,0.05,0.05,56,60,43,47,50,1.3
+Aug,58,65,68,46,50,51,37,40,43,0.07,0.06,0.05,58,62,45,49,52,1.3
