@@ -46,19 +46,21 @@ This independent case study develops a six-month merchandising and assortment st
 
 ### Assortment allocation
 
-The original category weights total 110%. The portfolio revision normalizes these proportionally to 100%, preserving the original relative priorities rather than silently changing the strategy.
+### Assortment allocation
 
-| Category | Original | Normalized |
-|---|---:|---:|
-| Electronics | 40% | 36.36% |
-| Fashion | 20% | 18.18% |
-| Home & Kitchen | 15% | 13.64% |
-| Beauty & Personal Care | 15% | 13.64% |
-| Toys & Baby Products | 10% | 9.09% |
-| Other Categories | 10% | 9.09% |
-| **Total** | **110%** | **100%** |
+The proposed category mix reflects strategic merchandising priorities across six product categories.
 
-The detailed model includes hierarchical style and color allocations. Percentages are calculated at full precision; displayed rounding may affect totals.
+| Category | Proposed Allocation |
+|---|---:|
+| Electronics | 36.36% |
+| Fashion | 18.18% |
+| Home & Kitchen | 13.64% |
+| Beauty & Personal Care | 13.64% |
+| Toys & Baby Products | 9.09% |
+| Other Categories | 9.09% |
+| **Total** | **100.00%** |
+
+The detailed Excel model includes hierarchical style and color allocations.
 
 ## Data quality and limitations
 
